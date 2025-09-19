@@ -61,7 +61,7 @@ The system comes pre-configured with filters for:
    ```
 
 4. **Access the interface:**
-   Open your browser to `http://localhost:8501`
+   Open your browser to `http://localhost:8501` or online at `https://ece-research-triage.streamlit.app/`
 
 ### Docker Deployment (Optional)
 
