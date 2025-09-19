@@ -2,7 +2,7 @@
 """
 Research Paper Triage System
 University of Peloponnese - Department of Electrical and Computer Engineering
-Dr. Dimitris G. Sotiropoulos, Assistaant Professor
+Dimitris G. Sotiropoulos, Assistant Professor
 
 Professional multiobjective paper recommendation system for academic research
 """
